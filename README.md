@@ -1,46 +1,48 @@
-<h1 align="center">Hi 👋, I'm Tasmidur</h1>
-<h6 align="center">
-  Experienced Full Stack Software Engineer with 3+ years expertise in Laravel, NodeJs, NestJs, MySQL, MongoDB, ELK Stack, RabbitMq, Kafka, Kafka Debezium, React, Vue Js, Socket, and Distributed Systems. Skilled in developing scalable software solutions and effective data storage systems. Proficient in creating dynamic, responsive user interfaces. Strong in building real-time applications using Socket and Distributed Systems
-</h6>
+# Md Tasmidur Rahman
+Senior Software Engineer | C#/.NET, TypeScript, PHP, SQL
+Bangladesh (remote) | tasmidurrahman@gmail.com | [phone]
+linkedin.com/in/tasmidur | github.com/tasmidur | packagist.org/packages/tasmidur | tasmidur.me
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tasmidur&label=Profile%20views&color=0e75b6&style=flat" alt="tasmidur" /> </p>
+## Summary
+Senior software engineer with nearly eight years of experience building and maintaining ERP, HR, hospitality and government systems. Experienced in refactoring existing code, fixing bugs and optimizing slow SQL queries. Author of open-source Laravel logging packages. [Uses Claude Code and checks AI-generated code for correctness.]
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tasmidur" alt="tasmidur" /></a> </p>
+## Skills
+- **Languages:** C#, TypeScript, JavaScript, PHP, SQL, OpenEdge ABL (Progress 4GL)
+- **Backend:** ASP.NET Core, Entity Framework Core, NestJS, Node.js, Laravel
+- **Frontend:** React, Next.js, Angular, Vue.js
+- **Data:** Oracle, PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch
+- **Architecture and tools:** RabbitMQ, Kafka, CQRS, Docker, GitLab CI, Stripe
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+## Experience
+**Senior Software Engineer, Akij Textile Mills Ltd.** | Jul 2026 – Present
+- Develop textile ERP modules for production, inventory, procurement, sales and export.
+- Design Oracle databases, build REST APIs and automate business workflows.
 
-- 🔭 I’m currently working on **Wire house management and HRMS**
+**Software Engineer, Bengal Mobile QA Solution** | Apr 2025 – Jun 2026
+*Client: Jazzware, hospitality integration platform*
+- Maintained and fixed hotel subscription billing under high request volumes.
+- Developed hotel billing, accounting and reporting features, including guest checkout bills.
+- Refactored queries and fixed bugs in an existing OpenEdge ABL codebase.
+- Optimized slow queries by adding indexes, removing slow subqueries, selecting only needed fields and paginating results.
+- Built notification features and used Elasticsearch for search and CQRS to separate reads from writes.
+- Worked with NestJS, PostgreSQL and RabbitMQ; set up SIP clients for hotel phone systems.
 
-- 🌱 I’m currently learning **NestJs, Laravel, ReactJs**
+**Software Engineer, BYSL Global Technology Group** | Sep 2022 – May 2025
+- Developed a multi-company HR management system from scratch, delivered as SaaS.
+- Built the platform to manage records for more than 50,000 employees across client companies.
+- Integrated Stripe payments; worked with NestJS, PostgreSQL and RabbitMQ.
 
-- 👯 I’m looking to collaborate on **Wire house management and HRMS**
+**Assistant Software Engineer, previously Jr. Software Engineer, Soft BD Ltd.** | Dec 2020 – Sep 2022
+- Contributed to NISE-3 (nise.gov.bd), Bangladesh's national platform for skills, education, employment and entrepreneurship.
+- Developed job portal, tracking and reporting features.
 
-- 👨‍💻 All of my projects are available at [https://tasmidur.netlify.app/](https://tasmidur.netlify.app/)
+**Software Engineer, Bemantech Ltd** | Jan 2019 – Nov 2020
+- Developed a CRM and an audit management system for a Bangladesh government agency.
 
-- 📝 I regularly write articles on [https://tasmidur.medium.com/](https://tasmidur.medium.com/)
+## Open Source
+- **kafka-monolog-handler:** sends Laravel logs to Kafka. 2,700+ Packagist downloads.
+- **zinc-search-monolog-handler:** sends Laravel logs to ZincSearch. 3,200+ Packagist downloads.
 
-- 💬 Ask me about **reactJs, Laravel, Node, NestJs**
-
-- 📫 How to reach me **tasmidurrahman@gmail.com**
-
-- 📄 Know about my experiences [https://tasmidur.netlify.app/static/media/tasmidur_resume.2f3fbc71.pdf](https://tasmidur.netlify.app/static/media/tasmidur_resume.2f3fbc71.pdf)
-
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/dev.tasmidur" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="dev.tasmidur" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/tasmidur" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tasmidur" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tasmidur&show_icons=true&locale=en&layout=compact" alt="tasmidur" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tasmidur&show_icons=true&locale=en" alt="tasmidur" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tasmidur&" alt="tasmidur" /></p>
-
+## Education
+**BSc Engineering, Information and Communication Technology** | 2015 – 2019
+Mawlana Bhashani Science and Technology University
